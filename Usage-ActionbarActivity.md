@@ -1,5 +1,3 @@
-	//设置标题
-	this.setTitle("首页");
 	//设置全屏
 	this.setFullScreen(true);
 	//设置window背景
@@ -18,5 +16,3 @@
 	this.getCustomActionBar().setDisplayShowHomeEnabled(true);
 	//设置Actionbar背景颜色
 	this.getCustomActionBar().setBackgroundResource(R.color.blue);
-	//设置标题对其方式
-	this.getCustomActionBar().setTitleGravity(Gravity.CENTER);
