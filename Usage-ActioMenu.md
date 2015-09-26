@@ -1,6 +1,3 @@
-
-#ActionMenu的使用
---
 new ActionMenuItem(int id,int text,int drawable,int show)；还重载了其他方法，具体请看其构造方法  
 id:唯一标示  
 text：文本   
