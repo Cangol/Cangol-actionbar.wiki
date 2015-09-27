@@ -3,7 +3,7 @@ id:唯一标识
 title: 文本  
 selected：是否选中 
  
-	ActionTab actionTab=this.getCustomActionBar().createdActionTab();
+	ActionTab actionTab=this.getCustomActionBar().getActionTab();
 	actionTab.newTab(1,"推荐",1);
 	actionTab.newTab(2,"关注",0);
 	actionTab.setOnTabSelectedListener(new ActionTabView.OnTabSelectedListener() {
